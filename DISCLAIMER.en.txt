@@ -1,0 +1,9 @@
+﻿Disclaimer and terms of use
+
+PS5LocPorter is an independent game localization utility by ZL6H. It is not affiliated with or endorsed by Sony or any game publisher.
+
+Use it only with files you have permission to modify. Respect intellectual property rights, platform terms and applicable laws. Installing the software grants no right to redistribute games, fonts or translations.
+
+Back up your game and save files. Work on a separate copy and check the results before use. Files can become corrupt and games may stop working. Results can vary across devices and versions.
+
+The software is provided as is, with no guarantee of compatibility with every game. To the extent permitted by law, the developer disclaims liability for damage or data loss arising from its use. This notice does not exclude any rights or liability that cannot lawfully be excluded.
