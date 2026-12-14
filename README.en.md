@@ -63,7 +63,7 @@ The app runs on Windows and processes the game files on your PC. I tested instal
 <details>
 <summary><strong>Where is the download?</strong></summary>
 
-Open the [release page](https://github.com/ZL66H/PS5LocPorter/releases/tag/v1.0.0) and select **PS5LocPorter-Setup.exe** under **Assets**. Compare the **SHA-256** checksum with the published value before installing. The tested installer has a self-signed ZL6H certificate, which may trigger a Windows warning. Keep Windows protections enabled.
+Open the [release page](https://github.com/ZL66H/PS5LocPorter/releases/tag/v1.0.0) and select **PS5LocPorter-Setup.exe** under **Assets**. Compare the **SHA-256** checksum with the published value before installing. Windows may display a warning. Keep Windows protections enabled.
 
 </details>
 

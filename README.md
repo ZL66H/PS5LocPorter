@@ -65,7 +65,7 @@
 <details>
 <summary><strong>وين التحميل؟</strong></summary>
 
-افتح [صفحة الإصدار](https://github.com/ZL66H/PS5LocPorter/releases/tag/v1.0.0) واختر **PS5LocPorter-Setup.exe** من قسم **Assets**. قارن بصمة **SHA-256** بالقيمة المنشورة قبل التثبيت. المثبّت الذي اختبرته موقّع بشهادة ذاتية باسم ZL6H وقد يظهر تحذير من ويندوز. أبقِ حماية جهازك مفعّلة.
+افتح [صفحة الإصدار](https://github.com/ZL66H/PS5LocPorter/releases/tag/v1.0.0) واختر **PS5LocPorter-Setup.exe** من قسم **Assets**. قارن بصمة **SHA-256** بالقيمة المنشورة قبل التثبيت. قد يظهر تحذير من ويندوز. أبقِ حماية جهازك مفعّلة.
 
 </details>
 
