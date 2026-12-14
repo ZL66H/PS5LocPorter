@@ -3,7 +3,7 @@
 <p align="center"><strong>Bring Arabic PC translations to compatible PS4 and PS5 games. Check your fonts before merging.</strong></p>
 <p align="center"><a href="#start">Getting started</a> &nbsp; · &nbsp; <a href="#tests">Test results</a> &nbsp; · &nbsp; <a href="#feedback">Feedback</a> &nbsp; · &nbsp; <a href="README.md">العربية</a></p>
 
-> **Experimental version** for 64-bit Windows. Arabic and English interface. No download is available yet.
+> **Experimental version** for 64-bit Windows. Arabic and English interface. [Download the installer from GitHub](https://github.com/ZL66H/PS5LocPorter/releases/download/v1.0.0/PS5LocPorter-Setup.exe) · [Release notes and checksum](https://github.com/ZL66H/PS5LocPorter/releases/tag/v1.0.0)
 
 This is my first software project. I wanted to know if an Arabic translation made for a PC game could work with the same game on PlayStation. I built **PS5LocPorter** to check an existing translation against game files, or to extract text for a new translation.
 
@@ -63,7 +63,7 @@ The app runs on Windows and processes the game files on your PC. I tested instal
 <details>
 <summary><strong>Where is the download?</strong></summary>
 
-The installer hasn't been published. If a download becomes available, the installer and its checksum will appear under **Releases**. The tested installer has a self-signed ZL6H certificate, which may trigger a Windows warning. Keep Windows protections enabled.
+Open the [release page](https://github.com/ZL66H/PS5LocPorter/releases/tag/v1.0.0) and select **PS5LocPorter-Setup.exe** under **Assets**. Compare the **SHA-256** checksum with the published value before installing. The tested installer has a self-signed ZL6H certificate, which may trigger a Windows warning. Keep Windows protections enabled.
 
 </details>
 
